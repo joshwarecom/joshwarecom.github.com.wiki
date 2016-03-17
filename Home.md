@@ -1,3 +1,3 @@
 Hello, wiki world...
 
-[Exit](/Exit)
+[Exit](/wiki/Exit)
