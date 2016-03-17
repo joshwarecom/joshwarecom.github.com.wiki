@@ -1,1 +1,3 @@
 Hello, wiki world...
+
+[Exit]
