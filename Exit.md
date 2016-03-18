@@ -1,3 +1,3 @@
 Goodbye, wiki world.
 
-[Really](Exit/Really)
+[Return Home](Home)
