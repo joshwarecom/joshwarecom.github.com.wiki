@@ -1,6 +1,8 @@
 Hello, wiki world...
 
 [Exit](Exit)
+[Category:TC](Category:TC)
+
 
 
 ***
