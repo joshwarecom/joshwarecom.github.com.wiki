@@ -1,3 +1,3 @@
-Goodbye, wiki world.
+Goodbye, wiki world...
 
 [Return Home](Home)
